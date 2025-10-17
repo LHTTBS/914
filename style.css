@@ -1,0 +1,64 @@
+.head{
+	margin: auto;
+	background-color:green;
+	width:400px;
+	height:40px;
+	color:white;
+	vertical-align:center;
+	}
+	
+h3{
+	font-size:20px;
+	opacity:0.5;
+	}
+	
+.body{
+	margin:auto;
+	background-color:orange;
+	width:400px;
+	height:300px;
+	}
+.footer
+{
+	margin:auto;
+	background-color:green;
+	width:400px;
+	height:50px;
+	color:#888888;
+	font-size:12px;
+}
+
+.infooter
+{
+	margin:auto;
+	position:absolute;
+	background-color:green;
+	margin-top:25px;
+	width:400px;
+	height:25px;
+}
+
+#phonebox
+{
+	width:200px;
+	height:30px;
+	font-size:20px; 	
+}
+
+.infoBox
+{
+	width:300px;
+	height:100px;
+	font-size:20px;
+	position:absolute;
+	margin-top:30px;
+	margin-left:50px;
+	color:white;
+}
+
+.btn
+{
+	position:absolute;
+	margin-top:200px;
+	margin-left:180px;
+}
